@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Plant-Me</title>
+    <style>
+      body {
+        background: rgba(255, 255, 255, 0.1);
+        backdrop-filter: blur(10px);
+        background-image: url("https://images.unsplash.com/photo-1494208133010-7227229a632a?ixlib=rb-1.2.1&ixid=MXwxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHw%3D&auto=format&fit=crop&w=668&q=80");
+        background-size: cover;
+        background-repeat: no-repeat;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+      }
+      h1,
+      h2,
+      p {
+        font-family: helvetica;
+        color: rgb(249, 247, 230);
+      }
+      h1 {
+        font-size: 64px;
+        font-weight: lighter;
+        text-align: center;
+        letter-spacing: 2px;
+      }
+      h2 {
+        font-size: 26px;
+        font-weight: lighter;
+        text-align: center;
+        line-height: 30px;
+      }
+      ul {
+        list-style: none;
+        padding: 0;
+        font-family: helvetica;
+        color: rgb(249, 247, 230);
+      }
+      li {
+        margin: 12px auto;
+        max-width: 260px;
+        text-align: center;
+        font-size: 18px;
+        background: rgba(197, 214, 186, 0.25);
+        padding: 16px;
+        border-radius: 20px;
+        transition: all 0.3s ease;
+      }
+
+      li:hover {
+        transform: translateY(-4px);
+        background: rgba(197, 214, 186, 0.5);
+      }
+      
+      .Buy-here {
+        font-size: 16px;
+        font-weight: lighter;
+        text-decoration: none;
+        text-decoration-color: wheat;
+        font-family: helvetica;
+        color: rgb(249, 247, 230);
+        text-align: center;
+        display: block;
+        opacity: 0.9;
+        transition: all 0.3s ease;
+        opacity: 1;
+        text-decoration: underline;
+      }
+
+      .Buy-here:hover {
+        text-decoration-line: none;
+        color: wheat;
+        opacity: 1;
+        text-decoration: underline;
+      }
+      .Check-here {
+        font-size: 16px;
+        font-weight: lighter;
+        text-decoration: none;
+        text-decoration-color: wheat;
+        color: rgb(249, 247, 230);
+        text-align: center;
+        font-family: helvetica;
+        display: block;
+        opacity: 0.9;
+        transition: all 0.3s ease
+      }
+      .Check-here:hover {
+        text-decoration-line: none;
+        color: wheat;
+      }
+
+      button {
+      background: linear-gradient(135deg, #3a736c, #6a8f6b);
+      font-size: 16px;
+      padding: 14px 28px;
+      border-radius: 30px;
+      transition: all 0.3s ease;
+    }
+    button:hover {
+      transform: translateY(-2px);
+      opacity: 0.9;
+    }
+      p {
+        font-size: 10px;
+        text-align: center;
+      }
+      .container {
+        max-width: 600px;
+        padding: 40px;
+        margin: 0 auto;
+        background: rgba(255, 255, 255, 0.08);
+        border-radius: 20px;
+        backdrop-filter: blur(12px);
+        box-shadow: 0 10px 40px rgba(0,0,0,0.2);
+      }
+    </style>
+  </head>
+  <body>
+    <div class="container">
+      <h1>Plant Me</h1>
+      <hr />
+
+      <h2>why <strong>should you</strong> ?</h2>
+      <ul>
+        <li
+          onmouseover="energyPlant(this,'Try PHILODENDRON plant!')"
+          onmouseout="energyPlant(this, '↑ energy')"
+        >
+          ↑ energy
+        </li>
+        <li
+          onmouseover="productivityPlant(this,'Try SNAKE plant!')"
+          onmouseout="productivityPlant(this, '↑ productivity')"
+        >
+          ↑ productivity
+        </li>
+        <li
+          onmouseover="airPlant(this,'Try FICUS plant!')"
+          onmouseout="airPlant(this, '↑ air quality')"
+        >
+          ↑ air quality
+        </li>
+
+        <li
+          onmouseover="spacePlant(this,'Try BIRDS OF PARADISE plant!')"
+          onmouseout="spacePlant(this, '↑ space richness')"
+        >
+          ↑ space richness
+        </li>
+      </ul>
+      <hr / >
+      <br />
+      <a href="https://www.google.com/maps/search/plant+shop+near+me/" target="_blank" class="Buy-here">
+        find plant shops near you
+      </a>
+      <br/>
+      <a href="https://bloomscape.com/plant-care-guides/" target="_blank" class="Check-here">
+      explore plant care guides
+    </a>
+      <br />
+      <button class="join-button">join Plant Me</button>
+      <p>This page was created by Maria Melo</p>
+    </div>
+    <script>
+      function energyPlant(obj, text) {
+        obj.innerText = text;
+      }
+      function productivityPlant(obj, text) {
+        obj.innerText = text;
+      }
+      function airPlant(obj, text) {
+        obj.innerText = text;
+      }
+      function spacePlant(obj, text) {
+        obj.innerText = text;
+      }
+
+      function joinUs() {
+        let answer = prompt("Do you want to bring more life into your space? 🌿");
+        answer = answer.toLowerCase().trim();
+
+        if (answer === "yes") {
+          alert("GREAT NEWS! You're one step closer to a more mindful space!");
+        } else {
+          alert("OH, I think you should give it a try!");
+        }
+
+        let name = prompt("What’s your name?");
+        let email = prompt("Where can we send you plant inspiration?");
+
+        alert(
+          "Thank you " +
+            name +
+            " 🌿 We'll share ideas to make your space feel more alive."
+        );
+      }
+      let joinButton = document.querySelector(".join-button");
+      joinButton.addEventListener("click", joinUs);
+    </script>
+  </body>
+</html>
